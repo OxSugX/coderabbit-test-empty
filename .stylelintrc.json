@@ -1,0 +1,1 @@
+{"extends":["./canary-extends.js"],"plugins":["./canary-plugin.js"],"rules":{"color-no-invalid-hex":true}}
